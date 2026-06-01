@@ -1,0 +1,71 @@
+body {
+  background: orangered !important;
+}
+
+.navbar-brand img {
+  width: 60px;
+  outline: 2px solid orange;
+}
+
+.navbar-nav {
+  font-size: 14pt;
+  margin-left: 40px;
+}
+
+a {
+  margin: 10px;
+}
+
+.active1, a:hover {
+  background: orangered;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  padding: 5px;
+  transition: all 0.6s;
+}
+
+.img1 {
+  margin-left: 50px;
+  border-radius: 5px;
+}
+
+.about {
+  margin-right: 20px;
+}
+
+.tm {
+  margin-left: 15px;
+  font-size: 8pt;
+  font-weight: bold;
+  color: white;
+  background: orangered;
+  padding: 5px;
+  border-radius: 3px;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+}
+
+@media screen and (max-width: 787px) {
+  .active1, a:hover {
+    background: none;
+  }
+
+  .navbar-nav {
+    font-size: 12pt;
+    margin-left: 0;
+  }
+
+  .carousel-caption {
+    font-size: 10px;
+    top: 8px;
+  }
+
+  .img-fluid {
+    width: 75%;
+    height: auto;
+  }
+}
